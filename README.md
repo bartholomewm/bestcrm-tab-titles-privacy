@@ -4,7 +4,7 @@ Rozszerzenie Chrome (Manifest V3) pokazuje tytuł otwartego działania BestCRM w
 
 ## Kod i instalacja testowa
 
-Kod wersji 1.1.2 znajduje się w `manifest.json`, `content.js` i katalogu `icons/`.
+Kod wersji 1.1.3 znajduje się w `manifest.json`, `content.js` i katalogu `icons/`.
 
 1. Pobierz repozytorium jako ZIP i rozpakuj je.
 2. Otwórz `chrome://extensions` i włącz **Tryb dewelopera**.
@@ -12,7 +12,7 @@ Kod wersji 1.1.2 znajduje się w `manifest.json`, `content.js` i katalogu `icons
 4. Kliknij **Załaduj rozpakowane** i wskaż katalog z plikiem `manifest.json`.
 5. Odśwież otwarte karty BestCRM.
 
-Wersja 1.1.2 pomija ukryte pola tytułu i ogranicza reakcję na zmiany niezwiązane z działaniem. Zmiana została sprawdzona lokalnie na przykładowej stronie; nie była testowana w zalogowanej sesji BestCRM ani opublikowana w Chrome Web Store.
+Wersja 1.1.3 pomija ukryte pola tytułu, ogranicza reakcję na zmiany niezwiązane z działaniem i obsługuje różne etykiety pola tytułu, w tym rezerwacje. Zmiana została sprawdzona lokalnie na przykładowej stronie; nie była testowana w zalogowanej sesji BestCRM ani opublikowana w Chrome Web Store.
 
 ## Prywatność
 

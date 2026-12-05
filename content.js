@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const TITLE_SELECTOR = 'span.title-input[aria-label="Wpisz jednoznaczny tytuł działania"]';
+  const TITLE_SELECTOR = '.activity-form .activity-title-wrapper span.title-input[role="textbox"]';
   const originalTitle = document.title;
   let titleSetByExtension = false;
   let updateTimer = null;
