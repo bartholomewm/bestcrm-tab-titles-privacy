@@ -12,7 +12,7 @@ Kod wersji 1.1.3 znajduje się w `manifest.json`, `content.js` i katalogu `icons
 4. Kliknij **Załaduj rozpakowane** i wskaż katalog z plikiem `manifest.json`.
 5. Odśwież otwarte karty BestCRM.
 
-Wersja 1.1.3 pomija ukryte pola tytułu, ogranicza reakcję na zmiany niezwiązane z działaniem i obsługuje różne etykiety pola tytułu, w tym rezerwacje. Zmiana została sprawdzona lokalnie na przykładowej stronie; nie była testowana w zalogowanej sesji BestCRM ani opublikowana w Chrome Web Store.
+Wersja 1.1.3 pomija ukryte pola tytułu, ogranicza reakcję na zmiany niezwiązane z działaniem i obsługuje różne etykiety pola tytułu, w tym rezerwacje. Zmiana została sprawdzona lokalnie na przykładowej stronie. Użytkownik potwierdził test wersji 1.1.3 w realnym BestCRM, w tym działania typu rezerwacja. Wersja nie została jeszcze opublikowana w Chrome Web Store.
 
 ## Prywatność
 
